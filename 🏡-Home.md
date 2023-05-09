@@ -4,5 +4,5 @@
 
 <br><br>
 
-## Features
+## ✨ Features
 - [x] 기능 구현 중
