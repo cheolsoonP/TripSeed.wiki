@@ -1,7 +1,7 @@
 ### ENJOY TRIP
 &nbsp;&nbsp;&nbsp;**[ℹ️ About](https://github.com/cheolsoonP/EnjoyTrip/wiki#enjoy-trip)**
 
-<br><br>
+<br>
 
 ### 개발자 가이드
 <details>
