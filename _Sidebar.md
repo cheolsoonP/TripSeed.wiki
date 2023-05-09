@@ -1,9 +1,9 @@
-### ENJOY TRIP
-&nbsp;&nbsp;&nbsp;**[ℹ️ About](https://github.com/cheolsoonP/EnjoyTrip/wiki#enjoy-trip)**
+## ENJOY TRIP
+**[ℹ️ About](https://github.com/cheolsoonP/EnjoyTrip/wiki#enjoy-trip)**
 
 <br>
 
-### 개발자 가이드
+## 개발자 가이드
 <details>
 <summary><b>Conventions</b></summary>
 <div markdown="1">
